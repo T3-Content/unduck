@@ -1,18 +1,18 @@
 # Unduck
 
-DuckDuckGo's bang redirects are too slow. Add the following URL as a custom search engine to your browser. Enables all of DuckDuckGo's bangs to work, but much faster.
+DuckDuckGo's bang redirects are too slow. Add the following URL as a custom search engine in your browser to use all of DuckDuckGo's bangs, but much faster.
 
 ```
 https://unduck.link?q=%s
 ```
 
-## How is it that much faster?
+## Why is it so much faster?
 
-DuckDuckGo does their redirects server side. Their DNS is...not always great. Result is that it often takes ages.
+DuckDuckGo handles its redirects server-side. Its DNS is... not always great. The result is that redirects often take ages.
 
-I solved this by doing all of the work client side. Once you've went to https://unduck.link once, the page is cache'd and will never need to be downloaded again. Your device does the redirects, not me.
+I've solved this by doing all the work client-side. Once you've visited https://unduck.link, the page is cached and doesn't need to be downloaded again unless the cache is cleared or invalidated. Your device does the redirects, not me.
 
-The redirect code is inline in the HTML, with the 150 most popular bangs. Searches with one of those bangs, or with no bang, redirect before anything else loads. The other bangs need one cached file (`public/bangs.txt`).
+The redirect code is inline in the HTML, along with the 150 most popular bangs. Searches with one of those bangs, or with no bang at all, redirect before anything else loads. The remaining bangs require just one additional cached file (`public/bangs.txt`).
 
 ## Bangs
 
