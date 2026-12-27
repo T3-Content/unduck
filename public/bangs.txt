@@ -1,6 +1,7 @@
 
 t3	www.t3.chat	https://www.t3.chat/new?q={{{s}}}
 npmx	npmx.dev	https://npmx.dev/search?q={{{s}}}
+priceinfoes	priceinfo.es	https://priceinfo.es/search?q={{{s}}}
 g	www.google.com	https://www.google.com/search?q={{{s}}}
 yt	www.youtube.com	https://www.youtube.com/results?search_query={{{s}}}
 w	en.wikipedia.org	https://en.wikipedia.org/wiki/Special:Search?search={{{s}}}
