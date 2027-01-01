@@ -30,6 +30,7 @@ export function resolveRedirect(query: string, defaultTrigger: string, table: st
 
   // `!gh` alone opens github.com, not an empty search.
   if (!terms) return `https://${target.domain}`;
+  // `{{{latin1}}}` is for old sites that do not read UTF-8: `escape` gives `%ED` for `í`, not `%C3%AD`.
   // Keep `/` readable for formats like `!ghr t3dotgg/unduck`.
-  return target.url.replace("{{{s}}}", encodeURIComponent(terms).replace(/%2F/g, "/"));
+  return target.url.replace("{{{latin1}}}", escape(terms)).replace("{{{s}}}", encodeURIComponent(terms).replace(/%2F/g, "/"));
 }
