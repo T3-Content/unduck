@@ -38,6 +38,8 @@ test("a latin1 bang does not use UTF-8", () => {
   assert.equal(resolve("!dcvb al·lot"), "https://dcvb.iec.cat/results.asp?Word=al%B7lot");
   assert.equal(resolve("!dcvb camí"), "https://dcvb.iec.cat/results.asp?Word=cam%ED");
   assert.equal(resolve("!dcvb cami\u0301"), "https://dcvb.iec.cat/results.asp?Word=cam%ED");
+  assert.equal(resolve("!dcvb coŀlegi"), "https://dcvb.iec.cat/results.asp?Word=col%B7legi");
+  assert.equal(resolve("!dcvb COĿLEGI"), "https://dcvb.iec.cat/results.asp?Word=COL%B7LEGI");
   assert.equal(resolve("!dcvb a+b c"), "https://dcvb.iec.cat/results.asp?Word=a%2Bb%20c");
   assert.equal(resolve("!gh camí"), "https://github.com/search?q=cam%C3%AD");
 });
