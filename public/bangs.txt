@@ -1,6 +1,11 @@
 
 t3	www.t3.chat	https://www.t3.chat/new?q={{{s}}}
 npmx	npmx.dev	https://npmx.dev/search?q={{{s}}}
+diec	dlc.iec.cat	https://dlc.iec.cat/Results?DecEntradaText={{{s}}}
+cat	dlc.iec.cat	https://dlc.iec.cat/Results?DecEntradaText={{{s}}}
+iec	dlc.iec.cat	https://dlc.iec.cat/Results?DecEntradaText={{{s}}}
+dcvb	dcvb.iec.cat	https://dcvb.iec.cat/results.asp?Word={{{latin1}}}
+alcover	dcvb.iec.cat	https://dcvb.iec.cat/results.asp?Word={{{latin1}}}
 g	www.google.com	https://www.google.com/search?q={{{s}}}
 yt	www.youtube.com	https://www.youtube.com/results?search_query={{{s}}}
 w	en.wikipedia.org	https://en.wikipedia.org/wiki/Special:Search?search={{{s}}}
@@ -1133,7 +1138,6 @@ u.gg	u.gg	https://u.gg/opensearch/?query={{{s}}}
 wrie	www.wordreference.com	http://www.wordreference.com/iten/{{{s}}}
 cbc	www.cbc.ca	https://www.cbc.ca/search?q={{{s}}}
 dicpixiv	dic.pixiv.net	http://dic.pixiv.net/a/{{{s}}}
-diec	dlc.iec.cat	https://dlc.iec.cat/results.asp?txtEntrada={{{s}}}
 docs.rs	docs.rs	https://docs.rs/releases/search?query={{{s}}}
 ebayit	www.ebay.it	https://www.ebay.it/sch/items/?_nkw={{{s}}}
 ebfr	www.ebay.fr	https://www.ebay.fr/sch/items/?_nkw={{{s}}}
@@ -1857,7 +1861,6 @@ amusic	music.amazon.com	https://music.amazon.com/search/{{{s}}}
 asg	smile.amazon.de	https://smile.amazon.de/s/?field-keywords={{{s}}}
 atk	www.americastestkitchen.com	https://www.americastestkitchen.com/search?q={{{s}}}
 azure	azure.microsoft.com	https://azure.microsoft.com/en-us/search/?q={{{s}}}
-cat	dlc.iec.cat	https://dlc.iec.cat/results.asp?txtEntrada={{{s}}}
 ch	chequeado.com	http://chequeado.com/?s={{{s}}}
 clojure	clojuredocs.org	http://clojuredocs.org/search?x=0&y=0&q={{{s}}}
 cnet	www.cnet.com	http://www.cnet.com/1770-5_1-0.html?query={{{s}}}&tag=srch&target=nw
@@ -2029,7 +2032,6 @@ gundam	gundam.wikia.com	http://gundam.wikia.com/wiki/Special:Search?search={{{s}
 gw2wiki	wiki.guildwars2.com	http://wiki.guildwars2.com/index.php?title=Special%3ASearch&search={{{s}}}&go=Go
 hepsib	www.hepsiburada.com	http://www.hepsiburada.com/ara?q={{{s}}}
 hx	hex.pm	https://hex.pm/packages?search={{{s}}}&sort=downloads
-iec	dlc.iec.cat	https://dlc.iec.cat/results.asp?txtEntrada={{{s}}}
 isaac	bindingofisaacrebirth.gamepedia.com	http://bindingofisaacrebirth.gamepedia.com/index.php?search={{{s}}}
 iso	distrowatch.com	https://distrowatch.com/table.php?distribution={{{s}}}
 jstor	www.jstor.org	http://www.jstor.org/action/doBasicSearch?Query={{{s}}}

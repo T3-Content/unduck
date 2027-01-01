@@ -1,4 +1,9 @@
 [
   { "t": "t3", "d": "www.t3.chat", "u": "https://www.t3.chat/new?q={{{s}}}" },
-  { "t": "npmx", "d": "npmx.dev", "u": "https://npmx.dev/search?q={{{s}}}" }
+  { "t": "npmx", "d": "npmx.dev", "u": "https://npmx.dev/search?q={{{s}}}" },
+  { "t": "diec", "d": "dlc.iec.cat", "u": "https://dlc.iec.cat/Results?DecEntradaText={{{s}}}" },
+  { "t": "cat", "d": "dlc.iec.cat", "u": "https://dlc.iec.cat/Results?DecEntradaText={{{s}}}" },
+  { "t": "iec", "d": "dlc.iec.cat", "u": "https://dlc.iec.cat/Results?DecEntradaText={{{s}}}" },
+  { "t": "dcvb", "d": "dcvb.iec.cat", "u": "https://dcvb.iec.cat/results.asp?Word={{{latin1}}}" },
+  { "t": "alcover", "d": "dcvb.iec.cat", "u": "https://dcvb.iec.cat/results.asp?Word={{{latin1}}}" }
 ]

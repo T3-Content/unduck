@@ -7,6 +7,7 @@ const table = [
   "g\twww.google.com\thttps://www.google.com/search?q={{{s}}}",
   "gh\tgithub.com\thttps://github.com/search?q={{{s}}}",
   "ghr\tgithub.com\thttps://github.com/{{{s}}}",
+  "dcvb\tdcvb.iec.cat\thttps://dcvb.iec.cat/results.asp?Word={{{latin1}}}",
   "",
 ].join("\n");
 const hot = table.slice(0, table.indexOf("\nghr\t") + 1);
@@ -31,6 +32,16 @@ test("a bang alone opens the site", () => {
 
 test("slashes stay readable", () => {
   assert.equal(resolve("!ghr t3dotgg/unduck"), "https://github.com/t3dotgg/unduck");
+});
+
+test("a latin1 bang does not use UTF-8", () => {
+  assert.equal(resolve("!dcvb al·lot"), "https://dcvb.iec.cat/results.asp?Word=al%B7lot");
+  assert.equal(resolve("!dcvb camí"), "https://dcvb.iec.cat/results.asp?Word=cam%ED");
+  assert.equal(resolve("!dcvb cami\u0301"), "https://dcvb.iec.cat/results.asp?Word=cam%ED");
+  assert.equal(resolve("!dcvb coŀlegi"), "https://dcvb.iec.cat/results.asp?Word=col%B7legi");
+  assert.equal(resolve("!dcvb COĿLEGI"), "https://dcvb.iec.cat/results.asp?Word=COL%B7LEGI");
+  assert.equal(resolve("!dcvb a+b c"), "https://dcvb.iec.cat/results.asp?Word=a%2Bb%20c");
+  assert.equal(resolve("!gh camí"), "https://github.com/search?q=cam%C3%AD");
 });
 
 test("an unknown bang stays in the search", () => {

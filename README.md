@@ -18,4 +18,4 @@ The redirect code is inline in the HTML, with the 150 most popular bangs. Search
 
 The bang list comes from DuckDuckGo. To update it, run `pnpm sync-bangs` and commit the result.
 
-To add or override a bang, edit `scripts/custom-bangs.json` and run `pnpm sync-bangs`.
+To add or override a bang, edit `scripts/custom-bangs.json` and run `pnpm sync-bangs`. In the URL, `{{{s}}}` is the search. Use `{{{latin1}}}` instead for old sites that do not read UTF-8.
